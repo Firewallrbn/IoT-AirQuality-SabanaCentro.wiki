@@ -6,4 +6,4 @@
 - [4. Autoevaluación del Protocolo de Pruebas](4.-Autoevaluación-del-Protocolo-de-Pruebas)
 - [5. Conclusiones, Retos, Trabajo Futuro y Referencias](5.-Conclusiones,-Retos,-Trabajo-Futuro-y-Referencias)
 - [6. Uso de la IA](6.-Uso-de-la-IA)
-- [7. Video de Validación](7.-Video-de-Validación)
+- [7. Video de Validación y Equipo de Trabajo](7.-Video-de-Validación-y-Equipo-de-Trabajo)
