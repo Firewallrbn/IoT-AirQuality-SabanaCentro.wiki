@@ -5,3 +5,4 @@
 - [3. Configuración Experimental, Resultados y Análisis](3.-Configuración-Experimental,-Resultados-y-Análisis)
 - [4. Autoevaluación del Protocolo de Pruebas](4.-Autoevaluación-del-Protocolo-de-Pruebas)
 - [5. Conclusiones, Retos, Trabajo Futuro y Referencias](5.-Conclusiones,-Retos,-Trabajo-Futuro-y-Referencias)
+- [7. Video de Validación](7.-Video-de-Validación)
