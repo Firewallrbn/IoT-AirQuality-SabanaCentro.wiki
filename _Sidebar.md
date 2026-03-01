@@ -1,6 +1,7 @@
 - [Home](Home)
 - [1. Resumen General, Motivación y Justificación](1.-Resumen-General,-Motivación-y-Justificación)
 - [2. Solución Propuesta](2.-Solución-Propuesta)
+- [2.5. Montaje Físico y Guía de Replicabilidad](2.5.-Montaje-Físico-y-Guía-de-Replicabilidad)
 - [3. Configuración Experimental, Resultados y Análisis](3.-Configuración-Experimental,-Resultados-y-Análisis)
 - [4. Autoevaluación del Protocolo de Pruebas](4.-Autoevaluación-del-Protocolo-de-Pruebas)
 - [5. Conclusiones, Retos, Trabajo Futuro y Referencias](5.-Conclusiones,-Retos,-Trabajo-Futuro-y-Referencias)
