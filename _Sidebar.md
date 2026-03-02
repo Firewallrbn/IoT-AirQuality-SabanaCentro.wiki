@@ -4,6 +4,6 @@
 - [2.5. Montaje Físico y Guía de Replicabilidad](2.5.-Montaje-Físico-y-Guía-de-Replicabilidad)
 - [3. Configuración Experimental, Resultados y Análisis](3.-Configuración-Experimental,-Resultados-y-Análisis)
 - [4. Autoevaluación del Protocolo de Pruebas](4.-Autoevaluación-del-Protocolo-de-Pruebas)
-- [5. Conclusiones, Retos, Trabajo Futuro y Referencias](5.-Conclusiones,-Retos,-Trabajo-Futuro-y-Referencias)
+- [5. Conclusiones, Retos, Trabajo Futuro, Referencias y Anexos](5.-Conclusiones,-Retos,-Trabajo-Futuro-y-Referencias)
 - [6. Uso de la IA](6.-Uso-de-la-IA)
 - [7. Video de Validación y Equipo de Trabajo](7.-Video-de-Validación-y-Equipo-de-Trabajo)
